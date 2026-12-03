@@ -16,7 +16,7 @@
 
 ## 3. The expected return
 
-**Per customer:** (Illustrative based on current information) A retained Enterprise contract is worth $28,000 a year. A retained Standard (mid-market) account is worth about $10,000 a year. Both assume about 80% gross margin.
+**Per customer:** (Illustrative based on current information) A retained Enterprise contract is worth $28,000 a year. A retained Standard (mid-market) account is worth about $10,000 a year. Both assume about 80% gross margin (assumption based on B2B SaaS median for software revenue).
 
 **Volume target:** Milestone 1 (pilot, through August 2027): Show that field adoption improves renewal rates at pilot customers compared with similar customers without it. Milestone 2 (rollout, year one): Raise Enterprise gross revenue retention by 3 points (about $125,000 in ARR on an assumed base of 150 accounts), and cut mid-market churn by a quarter across the 400 Standard accounts (about 20 accounts, or $200,000 in ARR). Total: About $325,000 a year in retained ARR from year 2. That pays back a staged investment of an estimated $500,000 in about two years.
 
