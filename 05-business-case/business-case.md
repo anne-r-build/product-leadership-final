@@ -22,4 +22,4 @@
 
 ## 4. The kill criterion
 
-> If percentage of field updates on pilot projects started in Meridian has not reached 60% by completion of the pilot period on August 31, 2027, stop building the offline experience beyond maintenance, move its 3 FTE to enterprise retention work, and remove the projected $325,000 in retained ARR from the plan.
+> If percentage of field updates on pilot projects started in Meridian has not reached 50% by completion of the pilot period on August 31, 2027, stop building the offline experience beyond maintenance, move its 3 FTE to enterprise retention work, and remove the projected $325,000 in retained ARR from the plan.
